@@ -1,6 +1,14 @@
-# VersionamentoBranchE2-CD
----
 
+<h1  align="center">
+     VersionamentoBranchE2-CD
+<h1/>
+    
+<p align="center">
+<img src="https://img.shields.io/badge/Disciplina-Versionamento%20-blue">
+<img src="https://img.shields.io/badge/Atualizado-2026-green">
+</p>
+
+---
 ## Objetivo
 
 Nesta atividade, você atuar ́a como um Cientista de Dados em um time de Machine
@@ -49,10 +57,10 @@ def produto_escalar ( v1 , v2 ) :
 
 Comandos Git:
 -  git checkout -b feat-distancia
--  Adicione as fun ̧c ̃oes ao arquivo e fa ̧ca o commit.
+-  Adicione as funções ao arquivo e faça o commit.
 
 ### Passo 3: Métricas de Erro (Branch feat-erro)
-Volte para a main e crie uma nova branch para implementar m ́etricas de performance
+Volte para a main e crie uma nova branch para implementar métricas de performance
 de modelos: MAE (Erro Médio Absoluto) e MSE (Erro Quadrático Médio).
 
 ```
@@ -65,4 +73,12 @@ def mse ( v1 , v2 ) :
     return sum (( a - b ) ** 2 for a , b in zip ( v1 , v2 ) ) / len ( v1 )
 
 ```
+Comandos Git:
+- git checkout main
+- git checkout -b feat-erro
+- Adicione as funções e faça o commit.
 
+### O Desafio: Integração e Conflito
+Sua tarefa final  ́e levar ambas as funcionalidades para a branch main.
+1. V ́a para a main e fa ̧ca o merge da branch feat-distancia.
+2. Tente fazer o merge da branch feat-erro.
